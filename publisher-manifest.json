@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "51163adfe2d7fb7f512be9c4",
+  "owner": "kkhyjvctj",
+  "repo": "page-83dfb1e95166b43ed0f99a43",
+  "title": "机场推荐",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "83dfb1e95166b43ed0f99a43",
+      "a": "机场推荐",
+      "b": "",
+      "entity": "机场推荐",
+      "brand": "机场推荐",
+      "separator": "",
+      "path": "index.html",
+      "hash": "d2f51b1e5bf6f1fbf10a0088ae0ecc3bc8417385f8264eaf828ce95094a2829a",
+      "content": {
+        "keyword1": "机场推荐",
+        "keyword2": "",
+        "primary_entity": "机场推荐",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "机场推荐提供专业的机场订阅服务和VPN网络加速方案。享受高速稳定节点，解锁流媒体，官方客户端下载便捷。",
+          "AI_DESCRIPTION": "机场推荐提供专业的机场订阅服务和VPN网络加速方案。享受高速稳定节点，解锁流媒体，官方客户端下载便捷。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        body {\n            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            margin: 0;\n            padding: 0;\n            background-color: #f8f4eb;\n            color: #333;\n            line-height: 1.7;\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        header {\n            background: linear-gradient(to right, #2d5016, #4a7c1f);\n            color: #fff;\n            padding: 20px;\n            text-align: center;\n        }\n        h1 {\n            margin: 0;\n            font-size: 2.5rem;\n        }\n        nav {\n            background: #4a7c1f;\n            padding: 12px;\n        }\n        nav a {\n            color: #fff;\n            margin: 0 15px;\n            text-decoration: none;\n            font-weight: 500;\n        }\n        main {\n            padding: 20px;\n        }\n        section {\n            margin-bottom: 30px;\n            padding: 25px;\n            background: #fff;\n            border-radius: 8px;\n            box-shadow: 0 2px 6px rgba(0,0,0,0.08);\n        }\n        h2 {\n            color: #2d5016;\n            border-bottom: 2px solid #4a7c1f;\n            padding-bottom: 12px;\n            margin-top: 0;\n        }\n        ul, ol {\n            padding-left: 22px;\n        }\n        li {\n            margin-bottom: 10px;\n        }\n        .plan {\n            border: 1px solid #4a7c1f;\n            padding: 18px;\n            margin-bottom: 18px;\n            border-radius: 8px;\n        }\n        .plan.featured {\n            background: #f0f7e8;\n            border-color: #2d5016;\n            position: relative;\n        }\n        .plan.featured::after {\n            content: \"推荐\";\n            position: absolute;\n            top: 12px;\n            right: 12px;\n            background: #2d5016;\n            color: #fff;\n            font-size: 0.75rem;\n            padding: 2px 8px;\n            border-radius: 9999px;\n        }\n        footer {\n            text-align: center;\n            padding: 25px;\n            background: #2d5016;\n            color: #fff;\n            font-size: 0.95rem;\n        }\n        a {\n            color: #2d5016;\n            text-decoration: none;\n        }\n        a:hover {\n            text-decoration: underline;\n        }\n        details {\n            margin-bottom: 15px;\n            border: 1px solid #ddd;\n            border-radius: 6px;\n            overflow: hidden;\n        }\n        summary {\n            font-weight: 600;\n            padding: 14px 18px;\n            background: #f8f4eb;\n            cursor: pointer;\n            list-style: none;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        p {\n            margin: 12px 0;\n        }\n        @media (max-width: 600px) {\n            h1 {\n                font-size: 2rem;\n            }\n        }\n    </style>\n    \n\n\n    <header>\n        <h1>机场推荐</h1>\n        <p>专业机场订阅与VPN网络加速</p>\n    </header>\n    <nav>\n        <a href=\"#intro\">品牌简介</a>\n        <a href=\"#scenarios\">使用场景</a>\n        <a href=\"#plans\">套餐选择</a>\n        <a href=\"#operation\">操作说明</a>\n        <a href=\"#faq\">常见问题</a>\n    </nav>\n    <main>\n        <section id=\"intro\">\n            <h2>品牌简介</h2>\n            <p>机场推荐是专业的机场订阅服务和VPN网络加速提供商。我们为您提供高速稳定的代理节点，支持全球用户轻松访问被屏蔽的内容。无论您是个人用户还是企业团队，我们都能满足您的需求。通过官方客户端下载，享受无缝连接和7x24小时在线支持。</p>\n        </section>\n        <section id=\"scenarios\">\n            <h2>使用场景</h2>\n            <p>机场推荐适用于多种场景：</p>\n            <ul>\n                <li>解锁流媒体平台，如Netflix、YouTube、Disney+ 等</li>\n                <li>游戏加速，提升在线游戏体验</li>\n                <li>远程办公和企业网络访问</li>\n                <li>科学上网，突破地区限制</li>\n                <li>多设备家庭共享网络</li>\n            </ul>\n        </section>\n        <section id=\"plans\">\n            <h2>套餐选择</h2>\n            <p>根据您的需求，选择最适合的套餐：</p>\n            <div class=\"plan\">\n                <h3>基础版</h3>\n                <p>¥15/月 | 按年付仅需 ¥150/年</p>\n                <ul>\n                    <li>每月 100GB 极速流量</li>\n                    <li>支持 3 台设备同时在线</li>\n                    <li>解锁基础流媒体</li>\n                    <li>普通线路节点池</li>\n                </ul>\n            </div>\n            <div class=\"plan featured\">\n                <h3>旗舰版</h3>\n                <p>¥35/月 | 按年付仅需 ¥350/年</p>\n                <ul>\n                    <li>每月 300GB 极速流量</li>\n                    <li>支持 5 台设备同时在线</li>\n                    <li>全节点原生流媒体解锁</li>\n                    <li>IPLC 专线游戏加速优化</li>\n                    <li>7x24 优先工单支持</li>\n                </ul>\n            </div>\n            <div class=\"plan\">\n                <h3>团队版</h3>\n                <p>¥85/月 | 按年付仅需 ¥850/年</p>\n                <ul>\n                    <li>每月 1000GB 极速流量</li>\n                    <li>支持 20 台设备同时在线</li>\n                    <li>VIP 专属高带宽节点</li>\n                    <li>支持企业定制路由</li>\n                    <li>专属客户经理服务</li>\n                </ul>\n            </div>\n        </section>\n        <section id=\"operation\">\n            <h2>操作说明</h2>\n            <p>简单几步即可开始使用机场推荐：</p>\n            <ol>\n                <li><strong>选择套餐</strong>：根据流量和设备需求选择适合的版本。</li>\n                <li><strong>完成订阅</strong>：通过官网支付，享受按月或按年优惠。</li>\n                <li><strong>获取凭证</strong>：订阅成功后，收到确认邮件，包含登录凭证和节点信息。</li>\n                <li><strong>下载客户端</strong>：访问官网下载官方客户端，支持多种操作系统。</li>\n                <li><strong>连接节点</strong>：在客户端中导入配置，选择优质节点即可加速上网。</li>\n            </ol>\n        </section>\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>什么是机场推荐？</summary>\n                <p>机场推荐是专业的VPN梯子和机场订阅服务，提供高速稳定的代理节点，帮助用户解锁被限制的网站和流媒体平台。我们的服务注重隐私保护和网络加速。</p>\n            </details>\n            <details>\n                <summary>如何选择套餐？</summary>\n                <p>基础版适合个人日常使用，旗舰版适合需要多设备和流媒体解锁的用户，团队版则为企业提供定制服务。根据每月流量和在线设备数选择。</p>\n            </details>\n            <details>\n                <summary>客户端如何下载？</summary>\n                <p>在官网上提供官方下载链接，下载后安装并登录账号，即可使用。支持Windows、macOS、Android、iOS等多种平台。</p>\n            </details>\n            <details>\n                <summary>支持哪些设备？</summary>\n                <p>我们的服务支持手机、平板、电脑等多个设备同时在线。无论您使用哪种设备，都能享受到稳定的高速连接。</p>\n            </details>\n            <details>\n                <summary>节点选择和加速效果如何？</summary>\n                <p>我们提供普通节点和IPLC专线节点，优化了游戏和流媒体的加速体验。节点池丰富，确保连接顺畅。</p>\n            </details>\n            <details>\n                <summary>售后支持和退款政策？</summary>\n                <p>我们提供7x24工单支持，优先响应用户问题。订阅后30天内可申请无理由退款。</p>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2024 机场推荐 | <a href=\"#\">官网下载</a> | 友情链接</p>\n    </footer>\n\n",
+          "hash": "7328bd49d589aeee617eb0810df19f5792c481cd6294e63fa8b86795dc9ff6ec",
+          "seo": {
+            "title": "机场推荐 - 机场订阅、VPN梯子网络加速 | 客户端下载官网",
+            "keywords": "机场推荐,机场订阅,VPN加速,梯子,网络加速器,客户端下载,官网下载",
+            "description": "机场推荐提供专业的机场订阅服务和VPN网络加速方案。享受高速稳定节点，解锁流媒体，官方客户端下载便捷。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "2v6ol.cn",
+    "host": "p-67f0b6c356.2v6ol.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "1330cdccf4e7bab1df63d9978f1c46a3d3e5359802cf02417c49fb0c55eeb388",
+    "sitemap.xml": "71a002d93937b3898ef68635118c803048c7a7a8de1c674297d0241366963f26",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "282a370f81a2d2a80cd0353540980fa609093ea2d8832893813afd73133d579e",
+    "robots.txt": "c9b80989aa95dd701f0696d0ccc9f6fec34d836dac2ee5ab650dfe7ad9769b50",
+    "c4439c5a76d01bf4201ee2065bfbde58.txt": "939a37d7fcaf651672e03c0871f03ca12604b56eb0b6dbf608ec1a4d21bdbc06"
+  },
+  "revision": "81bd1fe41826361b73434336add2a05fc30fecce4479a7655dc1c46daf2213ad"
+}
